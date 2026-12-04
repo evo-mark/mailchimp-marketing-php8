@@ -1,6 +1,6 @@
 {
     "name": "evo-mark/mailchimp-marketing-php8",
-    "version": "4.0.0",
+    "version": "4.1.0",
     "description": "PHP 8 compatible fork of the official PHP client for Mailchimp Marketing",
     "keywords": [
         "swagger",
@@ -21,8 +21,8 @@
         "ext-curl": "*",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "guzzlehttp/psr7": "^1.7 || ^2.0",
-        "guzzlehttp/guzzle": "^6.4 || ^7.2"
+        "guzzlehttp/psr7": "^1.7 || ^2.0 || ^3.0",
+        "guzzlehttp/guzzle": "^6.4 || ^7.2 || ^8.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^7",
